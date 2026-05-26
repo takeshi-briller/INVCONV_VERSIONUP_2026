@@ -1,0 +1,367 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+INVCONV
+</name>
+</assembly>
+<members>
+<member name="T:INVCONV.My.Resources.Resources">
+<summary>
+  ローカライズされた文字列などを検索するための、厳密に型指定されたリソース クラスです。
+</summary>
+</member>
+<member name="P:INVCONV.My.Resources.Resources.ResourceManager">
+<summary>
+  このクラスで使用されているキャッシュされた ResourceManager インスタンスを返します。
+</summary>
+</member>
+<member name="P:INVCONV.My.Resources.Resources.Culture">
+<summary>
+  すべてについて、現在のスレッドの CurrentUICulture プロパティをオーバーライドします
+  現在のスレッドの CurrentUICulture プロパティをオーバーライドします。
+</summary>
+</member>
+<member name="P:INVCONV.My.Resources.Resources.ribbons">
+<summary>
+  &lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;
+
+&lt;!--////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) Autodesk, Inc. All rights reserved
+// Written by Philippe Leefsma 2011 - ADN/Developer Technical Services
+//
+// Permission to use, copy, modify, and distribute this software in
+// object code form for any purpose and without fee is hereby granted,
+// provided that the above copyright notice appears in all copies and
+ [残りの文字列は切り詰められました]&quot;; に類似しているローカライズされた文字列を検索します。
+</summary>
+</member>
+<member name="T:INVCONV.clsCsvOutput">
+ <summary>
+ 
+ CSV OutPut
+ 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsCsvOutput.#ctor(System.String)">
+ <summary>
+ New
+ </summary>
+ <param name="anCsvFileName">属性CSVファイル名</param>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsCsvOutput.NewFileCreate">
+ <summary>
+ 属性ファイル新規作成
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsCsvOutput.WriteProperty">
+ <summary>
+ 属性ファイルに書き込み
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="T:INVCONV.clsDefine">
+ <summary>
+ 
+ 定数
+ 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="T:INVCONV.clsDocument">
+ <summary>
+ 
+ Inventor Document
+ 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDocument.#ctor">
+ <summary>
+ New
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDocument.Open(Inventor.Application,System.String,System.Int32@)">
+ <summary>
+ モデルファイルOpen
+ </summary>
+ <param name="anInvApp"></param>
+ <param name="anFileName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDocument.GetActiveDocument(Inventor.Application)">
+ <summary>
+ ActiveDocumentの取得
+ 図面(idw)以外はエラー
+ </summary>
+ <param name="anInvApp"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDocument.Close">
+ <summary>
+ Close
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDocument.GetModelDocumentProperty(Inventor.Document)">
+ <summary>
+ iPropert情報取得
+ </summary>
+ <param name="anDocument"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDocument.Active">
+ <summary>
+ Document Active
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="T:INVCONV.clsDocuworks">
+ <summary>
+ 
+ DocuWorksファイル
+ 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDocuworks.#ctor(System.String)">
+ <summary>
+ New
+ </summary>
+ <param name="anXdwFile"></param>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDocuworks.AddFile(System.String)">
+ <summary>
+ DocuWorksファイルへオリジナルファイを添付
+ </summary>
+ <param name="anOriginalDataFile"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDocuworks.AddFile(System.Collections.Generic.List{System.String})">
+ <summary>
+ DocuWorksファイルへオリジナルファイを添付
+ (複数ファイル一括)
+ </summary>
+ <param name="anOriginalDataFiles"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="T:INVCONV.clsDxfConvert">
+ <summary>
+ 
+ DXF変換
+ 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDxfConvert.#ctor(Inventor.Application,Inventor.Document,System.String)">
+ <summary>
+ New
+ </summary>
+ <param name="Application">Inventor Application Object</param>
+ <param name="anDocument">Inventor Document</param>
+ <param name="anDxfOutPutFolder">作業フォルダ</param>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsDxfConvert.PublishExecute(System.String,System.String)">
+ <summary>
+ 変換処理
+ </summary>
+ <param name="anDxfOutIni">DXF変換設定ファイル</param>
+ <param name="anDxfFileName">ファイル名(フォルダ無)</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="T:INVCONV.clsIniFile">
+ <summary>
+ 
+ 設定ファイル
+ 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsIniFile.#ctor">
+ <summary>
+ New
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsIniFile.ReadIniFile">
+ <summary>
+ 設定ファイル読込
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsIniFile.GetIni(System.String,System.String,System.String)">
+ <summary>
+ INIファイルから参照したいキーの値を取得する
+ </summary>
+ <param name="ApName">セクション名</param>
+ <param name="KeyName">項目名</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsIniFile.GetIni2(System.String,System.String,System.String)">
+ <summary>
+ INIファイルから参照したいキーの値を取得する
+ </summary>
+ <param name="ApName">セクション名</param>
+ <param name="KeyName">項目名</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsIniFile.GetLocalPath(System.String)">
+ <summary>
+ 実行パスから設定ファイルのフルパスを取得
+ </summary>
+ <param name="FileName"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsLog.write(System.String,System.String,System.String,System.String)">
+ <summary>
+ ログ出力
+ </summary>
+ <param name="anCommand"></param>
+ <param name="anFunction"></param>
+ <param name="anMessage"></param>
+ <param name="anLogLevel"></param>
+ <remarks></remarks>
+</member>
+<member name="T:INVCONV.clsStepConvert">
+ <summary>
+ 
+ STEP変換
+ 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsStepConvert.#ctor(Inventor.Application,Inventor.Document,System.String)">
+ <summary>
+ New
+ </summary>
+ <param name="Application">Inventor Application Object</param>
+ <param name="anDocument">Inventor Document</param>
+ <param name="anStepOutPutFolder">作業フォルダ</param>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsStepConvert.PublishExecute(System.Int32,System.Double,System.String)">
+ <summary>
+ 変換処理
+ </summary>
+ <param name="anAPtype">Application Protocol Type</param>
+ <param name="anStepFileName">ファイル名(フォルダ無)</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="T:INVCONV.clsXdwConvert">
+ <summary>
+ 
+ DocuWorks変換
+ 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsXdwConvert.#ctor(Inventor.Application,Inventor.Document,System.String)">
+ <summary>
+ New
+ </summary>
+ <param name="Application">Inventor Application Object</param>
+ <param name="anDocument">Inventor Document</param>
+ <param name="anXdwOutPutFolder">作業フォルダ</param>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsXdwConvert.PublishExecute(System.String,Inventor.PaperSizeEnum,Inventor.PrintScaleModeEnum,Inventor.PrintOrientationEnum,System.String)">
+ <summary>
+ 変換処理(印刷)
+ </summary>
+ <param name="anPrinter">Docuworksプリンタ名</param>
+ <param name="anPaperSize">用紙サイズ</param>
+ <param name="anScaleMode">スケール</param>
+ <param name="anOrientation">方向</param>
+ <param name="anStepFileName">ファイル名(フォルダ無)</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.clsXdwConvert.SaveCurrentUserSetting(System.String,System.String,System.String)">
+ <summary>
+ Docuworks出力先をレジストリに書き込み(REG_SZ)
+ </summary>
+ <param name="anSubKey"></param>
+ <param name="anKeyName"></param>
+ <param name="anValue"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="T:INVCONV.frmProgressBar">
+ <summary>
+ 
+ 進捗状況バー
+ 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.frmProgressBar.frmProgressBar_Load(System.Object,System.EventArgs)">
+ <summary>
+ Form Load
+ </summary>
+ <param name="sender"></param>
+ <param name="e"></param>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.frmProgressBar.frmProgressBar_Shown(System.Object,System.EventArgs)">
+ <summary>
+ Form Shown
+ </summary>
+ <param name="sender"></param>
+ <param name="e"></param>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.frmProgressBar.btnCancel_Click(System.Object,System.EventArgs)">
+ <summary>
+ Cancel押下
+ </summary>
+ <param name="sender"></param>
+ <param name="e"></param>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.frmProgressBar.ConvertExecute">
+ <summary>
+ 変換処理メイン
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.frmProgressBar.clsWorkFolder(System.String)">
+ <summary>
+ 作業フォルダ内のフォルダ削除
+ </summary>
+ <param name="anWorkFolder"></param>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.frmProgressBar.ProgressStart">
+ <summary>
+ 変換処理開始
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:INVCONV.frmProgressBar.ProgramErrored">
+ <summary>
+ エラーの為処理終了
+ </summary>
+ <remarks></remarks>
+</member>
+</members>
+</doc>

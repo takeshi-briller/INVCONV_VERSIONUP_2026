@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+
+  <assemblyIdentity name="INVCONV" version="1.0.0.0"></assemblyIdentity>
+
+  <clrClass clsid="{e4481127-0ba8-4347-ba79-afda916b4354}" 
+		progid="INVCONV.StandardAddInServer" 
+		threadingModel="Both" 
+		name="INVCONV.StandardAddInServer" 
+		runtimeVersion=""></clrClass>
+
+  <file name="INVCONV.dll" hashalg="SHA1"></file>
+
+</assembly>
